@@ -16,7 +16,14 @@ Complete [ITBA2001](https://github.com/NAIT-ITBA2001) and [ITBA2505](https://git
 flowchart TD
     ITBA2001["ITBA2001"] --> course["ITBA2506<br/>Requirements Management"]
     ITBA2505["ITBA2505"] --> course
+    course --> ITBA2105["ITBA2105"]
+    course --> ITBA3060["ITBA3060"]
 ```
+
+## Courses that require ITBA2506
+
+- [ITBA2105 · Continuous Improvement Methodologies](https://github.com/NAIT-ITBA2105)
+- [ITBA3060 · IT Business Analysis Capstone](https://github.com/NAIT-ITBA3060)
 
 ## ITBA links
 
